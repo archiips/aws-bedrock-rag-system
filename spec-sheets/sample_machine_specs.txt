@@ -1,0 +1,18 @@
+Machine Specifications Document
+
+Product: Industrial Conveyor Belt System Model CB-2024
+
+Technical Specifications:
+- Belt Width: 24 inches
+- Maximum Load Capacity: 500 lbs
+- Speed Range: 10-100 feet per minute
+- Motor: 5 HP, 3-phase, 480V
+
+Operating Instructions:
+1. Ensure all safety guards are in place
+2. Start motor using green button
+3. Adjust speed using VFD control panel
+
+Maintenance: Daily inspection, weekly lubrication
+
+Warranty: 2 years parts and labor
